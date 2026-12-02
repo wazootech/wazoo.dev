@@ -1,6 +1,6 @@
 # Wazoo
 
-> Intelligence is entering a new world.
+> Wazoo builds memory for AI agents: facts stored in a knowledge graph that agents can search and query.
 
 Source: https://wazoo.dev/
 
@@ -10,7 +10,7 @@ Private beta
 
 ## Join the Wazoo private beta.
 
-We are approving early teams manually. Tell us what you are building and we will follow up as soon as access opens.
+We are approving early teams manually. Tell us what you are building and we will follow up as soon as access opens. The beta is [free](https://docs.wazoo.dev/platform/pricing).
 
 [Request access](https://forms.gle/Se2rd3Znsr4S7Xz56)
 

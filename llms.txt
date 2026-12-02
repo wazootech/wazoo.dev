@@ -1,10 +1,10 @@
 # Wazoo
 
-> Intelligence is entering a new world.
+> Wazoo builds memory for AI agents: facts stored in a knowledge graph that agents can search and query.
 
 ## Pages
 
-- [Wazoo](https://wazoo.dev/index.md): Intelligence is entering a new world.
+- [Wazoo](https://wazoo.dev/index.md): Wazoo builds memory for AI agents: facts stored in a knowledge graph that agents can search and query.
 - [Team](https://wazoo.dev/team/index.md): Meet the team behind Wazoo Technologies.
 - [Brand Guidelines](https://wazoo.dev/brand/index.md): Official Wazoo visual identity, color, typography, motion, and design assets.
 - [Wazoo Stream privacy policy](https://wazoo.dev/stream-privacy/index.md): What the Wazoo Stream alerts tool reads from YouTube, where it keeps it, and how to remove it.
