@@ -10,8 +10,8 @@
 //
 // Production: the `wazoo.dev` custom domain serves the site from this Worker
 // (wazootech/workspace#67, #94). Cloudflare manages its DNS record and edge
-// certificate. www.wazoo.dev still points at GitHub Pages, which redirects
-// it to the apex, until it moves too.
+// certificate. www.wazoo.dev is redirected to the apex by a zone redirect
+// rule. GitHub Pages is off; this Worker is the only host.
 {
   "$schema": "https://unpkg.com/wrangler@4.112.0/config-schema.json",
   "name": "wazoo-dev",
