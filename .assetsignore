@@ -22,4 +22,3 @@ tsconfig.json
 .oxlintrc.json
 .prettierignore
 wrangler.jsonc
-CNAME
