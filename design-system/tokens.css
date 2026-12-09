@@ -1,5 +1,5 @@
 /* ============================================================
-   Wazoo Design Tokens v1.2.0
+   Wazoo Design Tokens v1.3.0
    Source of truth: DESIGN.md (root). Do not edit values here
    without updating DESIGN.md frontmatter in the same change.
 
@@ -15,6 +15,7 @@
   --wz-orange-500: #ff8c00; /* primary */
   --wz-orange-300: #ffb74d; /* primary-light */
   --wz-orange-600: #f57c00; /* primary-dark */
+  --wz-orange-800: #9a4f00; /* orange text on light backgrounds (5.4:1 on eggshell) */
   --wz-amber: #ffaa00; /* highlight */
   --wz-violet: #846ce4; /* selection */
   --wz-magenta: #ff00ff; /* glitch decorative only */
@@ -30,7 +31,8 @@
   --wz-gray-500: #7c7c7c; /* muted text on dark */
   --wz-white: #ffffff;
   --wz-zinc-700: #3f3f46; /* body text on light */
-  --wz-zinc-500: #71717a; /* muted text on light */
+  --wz-zinc-500: #71717a; /* decorative only on light: 4.3:1 on eggshell, under WCAG AA for text */
+  --wz-umber-600: #5c5548; /* muted text on light (6.6:1 on eggshell) */
 
   /* --- 2. Semantic: color (dark, default) ------------------ */
   --wz-bg: var(--wz-void-hex);
@@ -41,6 +43,8 @@
   --wz-primary: var(--wz-orange-500);
   --wz-primary-hover: var(--wz-orange-600);
   --wz-primary-subtle: var(--wz-orange-300);
+  /* Orange as text (links, hover). --wz-primary is for fills, underlines and marks; as text it fails on light. */
+  --wz-primary-text: var(--wz-orange-500);
   --wz-highlight: var(--wz-amber);
   --wz-selection: var(--wz-violet);
   --wz-border: #111111;
@@ -104,20 +108,23 @@
     --wz-bg: var(--wz-eggshell);
     --wz-surface: #ffffff;
     --wz-text: var(--wz-zinc-700);
-    --wz-text-muted: var(--wz-zinc-500);
+    --wz-text-muted: var(--wz-umber-600);
     --wz-heading: var(--wz-ink);
     --wz-primary: var(--wz-orange-500);
     --wz-primary-hover: var(--wz-orange-600);
+    --wz-primary-text: var(--wz-orange-800);
     --wz-border: #e5e7eb;
     --wz-border-subtle: #f1f5f9;
     --wz-nav-bg: rgba(247, 242, 232, 0.92);
     --wz-table-hover: #f9fafb;
     --wz-line: #ddd5c4;
-    --wz-focus: #9a4f00; /* brand orange is about 2:1 on eggshell */
-    --wz-status-attention: #9a4f00;
+    --wz-focus: var(
+      --wz-orange-800
+    ); /* brand orange is about 2:1 on eggshell */
+    --wz-status-attention: var(--wz-orange-800);
     --wz-status-active: var(--wz-ink);
     --wz-status-quiet: var(--wz-ink);
-    --wz-status-muted: #5c5548;
+    --wz-status-muted: var(--wz-umber-600);
     --wz-status-error: #b3261e;
   }
 }
@@ -148,7 +155,8 @@
 }
 
 /* --- Shared selection styling -------------------------------- */
+/* Void on violet is 5.1:1; white on violet is 4.0:1, under WCAG AA. */
 ::selection {
   background: var(--wz-selection);
-  color: var(--wz-white);
+  color: var(--wz-void-hex);
 }

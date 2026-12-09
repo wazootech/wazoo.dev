@@ -388,12 +388,12 @@ body {
 /* Selection styles */
 ::selection {
   background-color: #846ce4;
-  color: #ffffff;
+  color: #040404; /* void on violet is 5.1:1; white is 4.0:1 */
 }
 
 ::-moz-selection {
   background-color: #846ce4;
-  color: #ffffff;
+  color: #040404; /* void on violet is 5.1:1; white is 4.0:1 */
 }
 
 /* Wazoo Logo Animation and Styles */
@@ -644,8 +644,12 @@ body {
   }
   .link:hover,
   .nav-link:hover,
-  .social-link:hover {
-    color: #ff8c00; /* Sunset Orange */
+  .social-link:hover,
+  .legal-links a:hover {
+    color: #9a4f00; /* orange text on eggshell; brand orange is about 2:1 */
+  }
+  .legal-links a {
+    color: #5c5548; /* #7c7c7c is 3.7:1 on eggshell */
   }
   .quirk-breathe {
     animation: breathe-light 4s infinite ease-in-out;
