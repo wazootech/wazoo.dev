@@ -40,6 +40,13 @@ Then style against semantics only:
 }
 ```
 
+Tools that show dense lists, such as wtop and wboard, add compact type and use
+the status roles (`--wz-status-*`, `--wz-line`, `--wz-focus`):
+
+```html
+<html data-wz-density="compact"></html>
+```
+
 ## Canonical value resolution (v1.1)
 
 The archived `wazootech/brand` repo and DESIGN.md disagreed on two values.

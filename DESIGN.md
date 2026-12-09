@@ -1,5 +1,5 @@
 ---
-version: 1.0.0
+version: 1.2.0
 name: Wazoo
 colors:
   primary: "#FF8C00"
@@ -14,6 +14,20 @@ colors:
   text-muted: "#7C7C7C"
   white: "#FFFFFF"
   text-dark: "#1F1B14"
+  line: "#262626"
+  line-light: "#DDD5C4"
+  focus: "#FF8C00"
+  focus-light: "#9A4F00"
+  status-attention: "#FF8C00"
+  status-attention-light: "#9A4F00"
+  status-active: "#FFFFFF"
+  status-active-light: "#1F1B14"
+  status-quiet: "#B0B0B1"
+  status-quiet-light: "#1F1B14"
+  status-muted: "#7C7C7C"
+  status-muted-light: "#5C5548"
+  status-error: "#FF8A80"
+  status-error-light: "#B3261E"
 typography:
   fonts:
     body: "IBM Plex Mono, monospace"
@@ -76,6 +90,41 @@ Wazoo uses a dual-font system to balance readability with high-tech character:
   the product.
 - **Inter:** Reserved for the logotype, main page headings, and certain UI badge
   labels where sans-serif readability is preferred.
+
+## Compact (tools)
+
+Tools such as wtop and wboard show dense lists. They set
+`data-wz-density="compact"` on an element, usually `<html>`, and get smaller
+type:
+
+- Body: IBM Plex Mono, `0.875rem`, line height `1.5`.
+- Headings: Inter, `1.5rem`, `1.25rem` and `1rem`.
+- Caption: `0.875rem`.
+
+Everything else stays the same: colors, `8px` radius, `-0.025em` tracking and
+the spacing scale. Compact adds two half steps, `2px` and `6px`, for tight rows.
+Marketing pages do not use compact.
+
+## Status roles
+
+Tools show status with a shape and a word. Color only reinforces it. These are
+roles, not a hue palette:
+
+| Role      | Meaning           | Dark      | Light     |
+| --------- | ----------------- | --------- | --------- |
+| attention | Needs you         | `#FF8C00` | `#9A4F00` |
+| active    | Working now       | `#FFFFFF` | `#1F1B14` |
+| quiet     | Recent, no action | `#B0B0B1` | `#1F1B14` |
+| muted     | Parked or done    | `#7C7C7C` | `#5C5548` |
+| error     | Something failed  | `#FF8A80` | `#B3261E` |
+
+- Orange is the only accent. It means "needs you".
+- Red is only for errors.
+- Hairlines between rows use `line`; keyboard focus uses `focus`.
+- On light backgrounds, text uses `#9A4F00` instead of brand orange.
+  `#FF8C00` on eggshell is about 2:1, under WCAG AA.
+- Terminal UIs use the `terminal` section of `tokens.json`: a truecolor hex
+  and a 256-color fallback for each role.
 
 ## Motion
 
