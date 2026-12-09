@@ -1,5 +1,5 @@
 /* ============================================================
-   Wazoo Design Tokens v1.1.0
+   Wazoo Design Tokens v1.2.0
    Source of truth: DESIGN.md (root). Do not edit values here
    without updating DESIGN.md frontmatter in the same change.
 
@@ -7,6 +7,7 @@
      1. Primitive tokens   (--wz-<name>)     raw values
      2. Semantic tokens    (--wz-<role>)     what a value means
    Light mode is system-adaptive via prefers-color-scheme.
+   Tools opt into compact type with [data-wz-density="compact"].
    ============================================================ */
 
 :root {
@@ -46,6 +47,15 @@
   --wz-border-subtle: #1a1a1a;
   --wz-nav-bg: rgba(4, 4, 4, 0.92);
   --wz-table-hover: #080808;
+  --wz-line: #262626; /* hairline between rows */
+  --wz-focus: var(--wz-orange-500);
+
+  /* --- Semantic: status roles (orange means "needs you") ---- */
+  --wz-status-attention: var(--wz-orange-500);
+  --wz-status-active: var(--wz-white);
+  --wz-status-quiet: var(--wz-gray-400);
+  --wz-status-muted: var(--wz-gray-500);
+  --wz-status-error: #ff8a80;
 
   /* --- Semantic: typography --------------------------------- */
   --wz-font-body: "IBM Plex Mono", monospace;
@@ -53,6 +63,7 @@
     "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --wz-tracking-body: -0.025em;
   --wz-tracking-heading: -0.02em;
+  --wz-leading-body: 1.6;
 
   /* --- Semantic: type scale (min->fluid via clamp) ---------- */
   --wz-text-caption: 0.875rem;
@@ -62,7 +73,9 @@
   --wz-text-h1: 2.5rem;
 
   /* --- Semantic: spacing scale ------------------------------ */
+  --wz-space-0-5: 0.125rem;
   --wz-space-1: 0.25rem;
+  --wz-space-1-5: 0.375rem;
   --wz-space-2: 0.5rem;
   --wz-space-3: 0.75rem;
   --wz-space-4: 1rem;
@@ -99,7 +112,24 @@
     --wz-border-subtle: #f1f5f9;
     --wz-nav-bg: rgba(247, 242, 232, 0.92);
     --wz-table-hover: #f9fafb;
+    --wz-line: #ddd5c4;
+    --wz-focus: #9a4f00; /* brand orange is about 2:1 on eggshell */
+    --wz-status-attention: #9a4f00;
+    --wz-status-active: var(--wz-ink);
+    --wz-status-quiet: var(--wz-ink);
+    --wz-status-muted: #5c5548;
+    --wz-status-error: #b3261e;
   }
+}
+
+/* --- Compact density (tools such as wtop and wboard) -------- */
+[data-wz-density="compact"] {
+  --wz-text-body: 0.875rem;
+  --wz-leading-body: 1.5;
+  --wz-text-h1: 1.5rem;
+  --wz-text-h2: 1.25rem;
+  --wz-text-h3: 1rem;
+  --wz-text-caption: 0.875rem;
 }
 
 /* --- Reduced motion: collapse everything -------------------- */
