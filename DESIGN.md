@@ -1,5 +1,5 @@
 ---
-version: 1.2.0
+version: 1.3.0
 name: Wazoo
 colors:
   primary: "#FF8C00"
@@ -12,6 +12,9 @@ colors:
   light-bg: "#F7F2E8"
   text: "#B0B0B1"
   text-muted: "#7C7C7C"
+  text-muted-light: "#5C5548"
+  primary-text: "#FF8C00"
+  primary-text-light: "#9A4F00"
   white: "#FFFFFF"
   text-dark: "#1F1B14"
   line: "#262626"
@@ -80,6 +83,22 @@ The color palette is strictly divided into functional semantic roles:
     whites.
 - **Surface Elevation:** Elevated containers like cards, codeblocks, and menus
   use `#0F0F0F` in dark mode to stand out against the default background.
+
+### Readable text
+
+Every text color meets WCAG AA (4.5:1) on every background it sits on, in both
+themes. `scripts/contrast_test.ts` checks this against `tokens.json`.
+
+- **Orange as text** uses `--wz-primary-text`: brand orange in dark, `#9A4F00`
+  in light. Brand orange on eggshell is about 2:1, so in light mode
+  `--wz-primary` is for fills, underlines and marks, never text. Amber is
+  decorative only in light mode.
+- **Muted text in light mode** is `#5C5548` (6.6:1 on eggshell). Zinc
+  `#71717A` is 4.3:1 there, under AA.
+- **Text on an orange fill** is void or ink, never white (white is 2.3:1).
+- **Selected text** is void on violet (5.1:1).
+- **Controls** need a 3:1 boundary against their background. Hairlines
+  (`--wz-line`, `--wz-border`) are decoration only.
 
 ## Typography
 

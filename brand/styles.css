@@ -22,8 +22,11 @@
     --void: #F7F2E8;
     --surface: #FFFFFF;
     --text: #3F3F46;
-    --text-muted: #71717A;
+    --text-muted: #5C5548; /* #71717A is 4.3:1 on eggshell, under WCAG AA */
     --white: #1F1B14;
+    /* This page uses these as text. Brand orange on eggshell is about 2:1, so use the readable orange. */
+    --primary: #9A4F00;
+    --primary-light: #9A4F00;
     --border: #E5E7EB;
     --border-subtle: #F1F5F9;
     --nav-bg: rgba(247, 242, 232, 0.92);
