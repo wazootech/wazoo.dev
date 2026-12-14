@@ -1,3 +1,4 @@
+import { parseHTML } from "linkedom";
 import { ok, strictEqual, throws } from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
@@ -59,4 +60,35 @@ test("scripts, hidden content, and unfilled links are dropped", () => {
 
 test("a page without a description fails loudly", () => {
   throws(() => readPage("<h1>Title</h1><main></main>", "/"), /description/);
+});
+
+test("agent guide explains when to use Wazoo", () => {
+  ok(buildArtifacts(root).get("llms.txt")?.includes("## When to use Wazoo"));
+});
+
+test("homepage preview matches the canonical page and image dimensions", () => {
+  const { document } = parseHTML(read("index.html"));
+  const og = (key: string) =>
+    document
+      .querySelector(`meta[property="og:${key}"]`)
+      ?.getAttribute("content");
+  strictEqual(og("type"), "website");
+  strictEqual(og("url"), absolute("/"));
+  strictEqual(
+    og("url"),
+    document.querySelector('link[rel="canonical"]')?.getAttribute("href"),
+  );
+  strictEqual(og("title"), document.title);
+  strictEqual(
+    og("description"),
+    document.querySelector('meta[name="description"]')?.getAttribute("content"),
+  );
+  const image = "assets/wazoo-preview.png";
+  strictEqual(og("image"), absolute("/" + image));
+  const png = readFileSync(new URL(image, root));
+  strictEqual(png.readUInt32BE(16), 1200);
+  strictEqual(png.readUInt32BE(20), 630);
+  strictEqual(og("image:width"), "1200");
+  strictEqual(og("image:height"), "630");
+  ok(og("image:alt"));
 });

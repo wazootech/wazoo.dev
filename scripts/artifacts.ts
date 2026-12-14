@@ -22,6 +22,10 @@ function llmsTxt(pages: PageArtifact[]): string {
     "",
     `> ${home.description}`,
     "",
+    "## When to use Wazoo",
+    "",
+    "Use Wazoo when an AI agent needs to remember facts across sessions, search past information by meaning or keyword, or query relationships with SPARQL.",
+    "",
     "## Pages",
     "",
   ];
