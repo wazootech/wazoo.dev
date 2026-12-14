@@ -83,7 +83,7 @@ test("homepage preview matches the canonical page and image dimensions", () => {
     og("description"),
     document.querySelector('meta[name="description"]')?.getAttribute("content"),
   );
-  const image = "assets/wazoo-preview.png";
+  const image = "assets/wazoo_preview.png";
   strictEqual(og("image"), absolute("/" + image));
   const png = readFileSync(new URL(image, root));
   strictEqual(png.readUInt32BE(16), 1200);
