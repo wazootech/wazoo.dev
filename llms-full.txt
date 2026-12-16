@@ -6,11 +6,11 @@ Source: https://wazoo.dev/
 
 **Intelligence is entering a new world.**
 
-Private beta
+Alpha
 
-## Join the Wazoo private beta.
+## Join the Wazoo alpha.
 
-We are approving early teams manually. Tell us what you are building and we will follow up as soon as access opens. The beta is [free](https://docs.wazoo.dev/platform/pricing).
+We are approving early teams manually. Tell us what you are building and we will follow up as soon as access opens. The alpha is [free](https://docs.wazoo.dev/platform/pricing).
 
 [Request access](https://forms.gle/Se2rd3Znsr4S7Xz56)
 
