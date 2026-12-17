@@ -6,6 +6,8 @@ Source: https://wazoo.dev/
 
 **Intelligence is entering a new world.**
 
+Does your team need to verify the answers its AI agents give? [Build a company brain](https://docs.wazoo.dev/guides/company-brain).
+
 Alpha
 
 ## Join the Wazoo alpha.
