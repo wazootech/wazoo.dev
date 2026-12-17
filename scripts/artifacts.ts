@@ -26,6 +26,8 @@ function llmsTxt(pages: PageArtifact[]): string {
     "",
     "Use Wazoo when an AI agent needs to remember facts across sessions, search past information by meaning or keyword, or query relationships with SPARQL.",
     "",
+    "Start with the [documentation index](https://docs.wazoo.dev/llms.txt). Wazoo is in private beta; request access at https://wazoo.dev/.",
+    "",
     "## Pages",
     "",
   ];
