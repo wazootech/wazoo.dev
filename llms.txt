@@ -6,6 +6,8 @@
 
 Use Wazoo when an AI agent needs to remember facts across sessions, search past information by meaning or keyword, or query relationships with SPARQL.
 
+Start with the [documentation index](https://docs.wazoo.dev/llms.txt). Wazoo is in private beta; request access at https://wazoo.dev/.
+
 ## Pages
 
 - [Wazoo](https://wazoo.dev/index.md): Wazoo builds memory for AI agents: facts stored in a knowledge graph that agents can search and query.
