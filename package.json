@@ -2,7 +2,7 @@
   "name": "wazoo.dev",
   "private": true,
   "type": "module",
-  "packageManager": "bun@1.4.5",
+  "packageManager": "bun@1.5.0",
   "scripts": {
     "dev": "bun scripts/serve.ts",
     "motion": "cd animations && npm install && npm run build",
@@ -22,6 +22,6 @@
   "devDependencies": {
     "@types/node": "^26.0.0",
     "@types/turndown": "^5.0.5",
-    "oxlint": "1.97.0"
+    "oxlint": "1.98.0"
   }
 }
