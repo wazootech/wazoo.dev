@@ -14,6 +14,7 @@ animations
 *.md
 # Generated Markdown versions of the pages are part of the site.
 !index.md
+!DESIGN.md
 scripts
 package.json
 bun.lock

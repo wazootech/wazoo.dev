@@ -6,7 +6,7 @@ Source: https://wazoo.dev/
 
 **Intelligence is entering a new world.**
 
-Does your team need to verify the answers its AI agents give? [Build a company brain](https://docs.wazoo.dev/guides/company-brain).
+Wazoo gives AI agents memory across sessions. Store facts in a knowledge graph, search by meaning, and use SPARQL to check the relationships behind an answer. [Build a company brain](https://docs.wazoo.dev/guides/company-brain).
 
 Alpha
 
@@ -34,6 +34,8 @@ We are building living, breathing world models where AI agents navigate a determ
 
 Source: https://wazoo.dev/team/
 
+We build Wazoo, a memory system for AI agents. Our team works on Worlds, the tools developers use to store facts, search them, and check where an answer came from.
+
 ## Ethan Davidson
 
 Founding Engineer
@@ -45,6 +47,8 @@ Founding Engineer
 Software Engineer
 
 [GitHub](https://github.com/johncmanuel) [Website](https://johncarlomanuel.com/) [X](https://x.com/johncmanuel)
+
+Explore our [open-source projects](https://github.com/wazootech) to see what we’re building. Read the [developer guides](https://docs.wazoo.dev/) to connect an agent to a world and run your first query. If you have a question or want to share what you’ve built, join the team on [Discord](https://discord.gg/wpaavgRMAE).
 
 ---
 

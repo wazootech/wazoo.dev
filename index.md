@@ -6,7 +6,7 @@ Source: https://wazoo.dev/
 
 **Intelligence is entering a new world.**
 
-Does your team need to verify the answers its AI agents give? [Build a company brain](https://docs.wazoo.dev/guides/company-brain).
+Wazoo gives AI agents memory across sessions. Store facts in a knowledge graph, search by meaning, and use SPARQL to check the relationships behind an answer. [Build a company brain](https://docs.wazoo.dev/guides/company-brain).
 
 Alpha
 

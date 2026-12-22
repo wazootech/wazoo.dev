@@ -26,9 +26,14 @@ bun run generate
 
 CI fails if they are out of date. The page list is in `scripts/pages.ts`.
 
+Send `Accept: text/markdown` to any page in the sitemap to read its generated
+Markdown. Browsers and requests without a preference receive HTML. Both
+variants send `Vary: Accept`. Missing pages return 404 with a link to the
+agent guide when Markdown is requested.
+
 ## Deploys
 
-The site runs on Cloudflare Workers as static assets (`wrangler.jsonc`).
+The site runs on Cloudflare Workers with a Worker that negotiates static assets (`wrangler.jsonc`).
 Workers Builds deploys `main` to <https://wazoo.dev>, and every other branch
 gets a preview at `<branch>.preview.wazoo.dev`, linked from its pull request.
 
