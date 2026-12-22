@@ -18,8 +18,8 @@
   "compatibility_date": "2026-11-01",
   "assets": {
     "directory": ".",
-    // Matches GitHub Pages: unknown paths get 404.html, which resolves
-    // shortlinks client-side.
+    // Unknown paths get 404.html. Short links are HTTP redirects in
+    // `_redirects`, generated from shortlinks.json.
     "not_found_handling": "404-page",
   },
   "workers_dev": true,
