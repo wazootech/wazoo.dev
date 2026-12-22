@@ -8,6 +8,8 @@ This repository contains the public Wazoo website.
 
 - Keep company claims aligned with the site JSON-LD and current public
   positioning.
+- Publish only real testimonials: a named customer's own words, with their
+  permission on file. This also applies to the Console.
 - Use `package.json` as the source of truth for local tasks.
 - Run `bun run fmt` when editing source or content.
 - After editing a page, run `bun run generate` and `bun run test`. Never
