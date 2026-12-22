@@ -4,8 +4,6 @@
 
 Source: https://wazoo.dev/team/
 
-We build Wazoo, a memory system for AI agents. Our team works on Worlds, the tools developers use to store facts, search them, and check where an answer came from.
-
 ## Ethan Davidson
 
 Founding Engineer

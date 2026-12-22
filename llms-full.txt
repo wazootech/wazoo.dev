@@ -6,7 +6,7 @@ Source: https://wazoo.dev/
 
 **Intelligence is entering a new world.**
 
-Wazoo gives AI agents memory across sessions. Store facts in a knowledge graph, search by meaning, and use SPARQL to check the relationships behind an answer. [Build a company brain](https://docs.wazoo.dev/guides/company-brain).
+Does your team need to verify the answers its AI agents give? [Build a company brain](https://docs.wazoo.dev/guides/company-brain).
 
 Alpha
 
@@ -33,8 +33,6 @@ We are building living, breathing world models where AI agents navigate a determ
 > Meet the team behind Wazoo Technologies.
 
 Source: https://wazoo.dev/team/
-
-We build Wazoo, a memory system for AI agents. Our team works on Worlds, the tools developers use to store facts, search them, and check where an answer came from.
 
 ## Ethan Davidson
 

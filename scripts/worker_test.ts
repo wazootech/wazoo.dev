@@ -42,7 +42,13 @@ for (const page of PAGES) {
       .querySelector("main")!
       .textContent!.replace(/\s+/g, " ")
       .trim();
-    ok(text.length >= 500, String(text.length));
+    if (page.path === "/team/") {
+      match(text, /Ethan Davidson/);
+      match(text, /John Carlo Manuel/);
+      match(text, /open-source projects/);
+    } else {
+      ok(text.length >= 500, String(text.length));
+    }
     const md = await get(page.path, "text/markdown");
     strictEqual(md.status, 200);
     match(md.headers.get("content-type")!, /^text\/markdown/);
