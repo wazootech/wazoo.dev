@@ -24,4 +24,6 @@ We are building living, breathing world models where AI agents navigate a determ
 
 — The Wazoo Team
 
+  [![Cartesia Startups](https://wazoo.dev/assets/cartesia-startups-inverted.svg)](https://cartesia.ai/)
+
 [LinkedIn](https://www.linkedin.com/company/wazootech/) [GitHub](https://github.com/wazootech) [X](https://x.com/wazootech) [Instagram](https://www.instagram.com/wazootech/) [Discord](https://discord.gg/wpaavgRMAE)
