@@ -26,7 +26,7 @@ function llmsTxt(pages: PageArtifact[]): string {
     "",
     "Use Wazoo when an AI agent needs to remember facts across sessions, search past information by meaning or keyword, or query relationships with SPARQL.",
     "",
-    "Start with the [documentation index](https://docs.wazoo.dev/llms.txt). Wazoo is in alpha. [Request access](https://wazoo.dev/alpha).",
+    "Start with the [documentation index](https://docs.wazoo.dev/llms.txt). Wazoo is in alpha. [Sign up](https://console.wazoo.dev); no approval is needed.",
     "",
     "## Pages",
     "",
@@ -62,6 +62,18 @@ function sitemap(): string {
   ].join("\n");
 }
 
+/** Cloudflare redirect rules for shortlinks.json. Text after a name is kept. */
+export function redirects(links: Record<string, string>): string {
+  const exact: string[] = [];
+  const nested: string[] = [];
+  for (const [name, url] of Object.entries(links)) {
+    exact.push(`/${name} ${url} 302`, `/${name}/ ${url} 302`);
+    nested.push(`/${name}/* ${url.replace(/\/$/, "")}/:splat 302`);
+  }
+  // Cloudflare wants every exact rule before the first wildcard rule.
+  return [...exact, ...nested, ""].join("\n");
+}
+
 /** Every generated file, keyed by its path from the repository root. */
 export function buildArtifacts(root: URL): Map<string, string> {
   const pages = PAGES.map((page) =>
@@ -74,5 +86,7 @@ export function buildArtifacts(root: URL): Map<string, string> {
   files.set("llms.txt", llmsTxt(pages));
   files.set("llms-full.txt", pages.map(pageMarkdown).join("\n---\n\n"));
   files.set("sitemap.xml", sitemap());
+  const links = readFileSync(new URL("shortlinks.json", root), "utf8");
+  files.set("_redirects", redirects(JSON.parse(links)));
   return files;
 }

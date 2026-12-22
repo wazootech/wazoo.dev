@@ -26,6 +26,12 @@ bun run generate
 
 CI fails if they are out of date. The page list is in `scripts/pages.ts`.
 
+## Short links
+
+`shortlinks.json` lists short links such as <https://wazoo.dev/meet>. After
+editing it, run `bun run generate` to update `_redirects`, which Cloudflare
+turns into HTTP redirects.
+
 ## Deploys
 
 The site runs on Cloudflare Workers as static assets (`wrangler.jsonc`).
