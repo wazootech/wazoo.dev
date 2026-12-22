@@ -333,9 +333,34 @@ body {
   margin-top: 0.5rem;
 }
 
+/* Partner Logos */
+.partner-logos {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.partner-logos a {
+  display: inline-flex;
+  align-items: center;
+  transition: opacity 0.3s ease;
+}
+
+.partner-logos a:hover {
+  opacity: 0.8;
+}
+
+.partner-logos img {
+  display: block;
+  height: 24px;
+  width: auto;
+}
+
 /* Legal Links */
 .legal-links {
-  margin-top: 1.5rem;
+  margin-top: 1rem;
   display: flex;
   flex-wrap: wrap;
   gap: 1.25rem;

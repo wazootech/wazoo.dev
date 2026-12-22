@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import { strictEqual, ok, match } from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { parseHTML } from "linkedom";
 import { PAGES } from "./pages.ts";
 
@@ -40,6 +40,18 @@ test("all ten footer icons resolve to a shape in the sprite", () => {
         use.getAttribute("href")!.replace("/assets/social.svg", "") + " path",
       ),
     );
+});
+
+test("homepage shows the Cartesia Startups logo without JavaScript", () => {
+  const { document } = parseHTML(readFileSync("index.html", "utf8"));
+  const link = document.querySelector('a[href="https://cartesia.ai"]');
+  ok(link);
+  const image = link.querySelector("picture img");
+  ok(image?.getAttribute("alt"));
+  for (const source of link.querySelectorAll("picture source")) {
+    const asset = source.getAttribute("srcset")!.replace(/^\//, "");
+    ok(existsSync(asset), asset);
+  }
 });
 
 test("the brand guide's design file is included in static assets", () => {
