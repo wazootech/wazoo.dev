@@ -26,4 +26,6 @@ We are building living, breathing world models where AI agents navigate a determ
 
   [![Cartesia Startups](https://wazoo.dev/assets/cartesia-startups-inverted.svg)](https://cartesia.ai/)
 
+ [![Pixel skull bunny logo](https://wazoo.dev/assets/little-ai-company.svg) Evals sponsored by The Little AI Company](https://littleaicompany.com/)
+
 [LinkedIn](https://www.linkedin.com/company/wazootech/) [GitHub](https://github.com/wazootech) [X](https://x.com/wazootech) [Instagram](https://www.instagram.com/wazootech/) [Discord](https://discord.gg/wpaavgRMAE)
