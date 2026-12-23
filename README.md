@@ -26,6 +26,25 @@ bun run generate
 
 CI fails if they are out of date. The page list is in `scripts/pages.ts`.
 
+### Markdown at the page URL
+
+A request for a page with `Accept: text/markdown` gets the page's `index.md`.
+The rule that does this is **not in this repository**. It is a URL rewrite rule
+in Cloudflare, under Rules for the `wazoo.dev` zone:
+
+```text
+Match:        http.host eq "wazoo.dev" and http.request.uri.path in {"/" "/team/" "/brand/" "/stream-privacy/"} and any(lower(http.request.headers["accept"][*])[*] contains "text/markdown")
+Rewrite path: concat(http.request.uri.path, "index.md")
+```
+
+When you add or remove a page, update the rule here and in Cloudflare. The
+generated `_headers` file sends `Vary: Accept`, so caches keep both versions
+apart. Previews and `bun run dev` always serve HTML.
+
+`bun run test:live` checks the live site. The
+[markdown-live workflow](https://github.com/wazootech/wazoo.dev/actions/workflows/markdown-live.yml)
+runs it daily, and fails if the rule is changed or removed.
+
 ## Short links
 
 `shortlinks.json` lists short links such as <https://wazoo.dev/meet>. After

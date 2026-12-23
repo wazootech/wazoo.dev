@@ -74,6 +74,17 @@ export function redirects(links: Record<string, string>): string {
   return [...exact, ...nested, ""].join("\n");
 }
 
+/**
+ * varyHeaders is the `_headers` file: `Vary: Accept` on each page and on its
+ * Markdown. Cloudflare matches these paths after its rewrite rule has run.
+ */
+export function varyHeaders(paths: string[]): string {
+  return paths
+    .flatMap((path) => [path, markdownPathFor(path)])
+    .map((path) => `${path}\n  Vary: Accept\n`)
+    .join("");
+}
+
 /** Every generated file, keyed by its path from the repository root. */
 export function buildArtifacts(root: URL): Map<string, string> {
   const pages = PAGES.map((page) =>
@@ -86,6 +97,7 @@ export function buildArtifacts(root: URL): Map<string, string> {
   files.set("llms.txt", llmsTxt(pages));
   files.set("llms-full.txt", pages.map(pageMarkdown).join("\n---\n\n"));
   files.set("sitemap.xml", sitemap());
+  files.set("_headers", varyHeaders(PAGES.map((page) => page.path)));
   const links = readFileSync(new URL("shortlinks.json", root), "utf8");
   files.set("_redirects", redirects(JSON.parse(links)));
   return files;
