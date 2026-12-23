@@ -1,5 +1,5 @@
 import { parseHTML } from "linkedom";
-import { ok, strictEqual, throws } from "node:assert/strict";
+import { deepStrictEqual, ok, strictEqual, throws } from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { buildArtifacts, redirects } from "./artifacts.ts";
@@ -74,6 +74,16 @@ test("short links become redirects, exact rules first", () => {
       "/in/* https://c.example/d/:splat 302",
       "",
     ].join("\n"),
+  );
+});
+
+test("the documented Cloudflare rule lists every page", () => {
+  const rule = read("README.md").match(/uri\.path in \{([^}]*)\}/)?.[1];
+  const paths = Array.from(rule?.matchAll(/"([^"]+)"/g) ?? [], (m) => m[1]);
+  deepStrictEqual(
+    paths,
+    PAGES.map((page) => page.path),
+    "update the rule in README.md, then in Cloudflare",
   );
 });
 

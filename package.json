@@ -12,6 +12,7 @@
     "lint": "oxlint --deny-warnings scripts",
     "check": "bun check --no-script",
     "test": "bun test ./scripts",
+    "test:live": "bun test ./scripts/live.ts",
     "ci": "bun run fmt:check && bun run lint && bun run check && bun run test"
   },
   "dependencies": {

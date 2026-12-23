@@ -13,7 +13,8 @@ This repository contains the public Wazoo website.
 - Use `package.json` as the source of truth for local tasks.
 - Run `bun run fmt` when editing source or content.
 - After editing a page, run `bun run generate` and `bun run test`. Never
-  edit the generated `llms*.txt`, `sitemap.xml`, or `index.md` files by hand.
+  edit the generated `llms*.txt`, `sitemap.xml`, `_headers`, or `index.md` files
+  by hand.
 - For visual changes, run the local dev task and inspect the rendered page
   before finishing when practical.
 
