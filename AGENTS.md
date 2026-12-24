@@ -30,5 +30,5 @@ this repo's specifics:
 - Actions in `.github/workflows/` are pinned to commit SHAs and CI floats Bun
   on `1.x`; `renovate.json` keeps them current.
 - `.github/CODEOWNERS` assigns `* @EthanThatOneKid`.
-- There is no `code-health.yml`: the code is the shipped `snake.js` asset and
-  the small generator in `scripts/`.
+- There is no `code-health.yml`: the code is the shipped `snake.js` asset,
+  the small generator in `scripts/`, and the 404 Worker in `worker/`.

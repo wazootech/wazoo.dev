@@ -39,7 +39,13 @@ Rewrite path: concat(http.request.uri.path, "index.md")
 
 When you add or remove a page, update the rule here and in Cloudflare. The
 generated `_headers` file sends `Vary: Accept`, so caches keep both versions
-apart. Previews and `bun run dev` always serve HTML.
+apart. For these pages, previews and `bun run dev` always serve HTML.
+
+An unknown path is a 404 for everyone. A client that prefers `text/markdown`
+gets a short Markdown body with links to recover, and everyone else gets
+`404.html`. The Worker in `worker/index.ts` does this, on previews too. It runs
+only when no page, file, or short link matches. To try it locally, run
+`npx wrangler dev`.
 
 `bun run test:live` checks the live site. The
 [markdown-live workflow](https://github.com/wazootech/wazoo.dev/actions/workflows/markdown-live.yml)
@@ -53,7 +59,8 @@ turns into HTTP redirects.
 
 ## Deploys
 
-The site runs on Cloudflare Workers as static assets (`wrangler.jsonc`).
+The site runs on Cloudflare Workers as static assets, with a small Worker for
+unknown paths (`wrangler.jsonc`).
 Workers Builds deploys `main` to <https://wazoo.dev>, and every other branch
 gets a preview at `<branch>.preview.wazoo.dev`, linked from its pull request.
 

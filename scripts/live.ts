@@ -1,7 +1,7 @@
 /**
  * live.ts checks that https://wazoo.dev serves Markdown to agents and HTML to
- * everyone else. That depends on a rule stored in Cloudflare (see README.md),
- * so it runs with `bun run test:live`, not with the offline tests.
+ * everyone else. Pages depend on a rule stored in Cloudflare (see README.md), so
+ * it runs with `bun run test:live`, not with the offline tests.
  */
 import { match, ok, strictEqual } from "node:assert/strict";
 import { request } from "node:https";
@@ -44,15 +44,15 @@ function get(path: string, accept?: string): Promise<Reply> {
   });
 }
 
-function isMarkdown(reply: Reply): void {
-  strictEqual(reply.status, 200);
+function isMarkdown(reply: Reply, status = 200): void {
+  strictEqual(reply.status, status);
   match(reply.type, /^text\/markdown\b/);
   match(reply.vary, /\baccept\b/i);
   ok(reply.body.startsWith("# "), reply.body.slice(0, 80));
 }
 
-function isHtml(reply: Reply): void {
-  strictEqual(reply.status, 200);
+function isHtml(reply: Reply, status = 200): void {
+  strictEqual(reply.status, status);
   match(reply.type, /^text\/html\b/);
   match(reply.vary, /\baccept\b/i);
   match(reply.body, /^<!doctype html>/i);
@@ -78,3 +78,12 @@ for (const { path } of PAGES) {
     isHtml(await get(path));
   });
 }
+
+test("an unknown path is a 404 in Markdown or HTML", async () => {
+  const path = "/no-such-page";
+  const markdown = await get(path, "text/markdown");
+  isMarkdown(markdown, 404);
+  match(markdown.body, /https:\/\/wazoo\.dev\/llms\.txt/);
+  isHtml(await get(path, BROWSER), 404);
+  isHtml(await get(path), 404);
+});
