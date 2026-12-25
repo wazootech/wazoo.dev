@@ -10,6 +10,10 @@
 /x/ https://x.com/wazootech 302
 /meet https://calendar.app.google/nnGTzDSGj1SoXNMPA 302
 /meet/ https://calendar.app.google/nnGTzDSGj1SoXNMPA 302
+/live https://www.youtube.com/@WazooEthan/live 302
+/live/ https://www.youtube.com/@WazooEthan/live 302
+/calendar https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wazoo+live+stream+%2B+Discord+voice+chat&dates=20270105T183000%2F20270105T200000&ctz=America%2FLos_Angeles&location=https%3A%2F%2Fwww.youtube.com%2F%40WazooEthan%2Flive&details=Stream+at+6%3A30+PM+PT%2C+then+voice+chat+at+7%3A30+PM+PT%3A+https%3A%2F%2Fdiscord.gg%2FwpaavgRMAE 302
+/calendar/ https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wazoo+live+stream+%2B+Discord+voice+chat&dates=20270105T183000%2F20270105T200000&ctz=America%2FLos_Angeles&location=https%3A%2F%2Fwww.youtube.com%2F%40WazooEthan%2Flive&details=Stream+at+6%3A30+PM+PT%2C+then+voice+chat+at+7%3A30+PM+PT%3A+https%3A%2F%2Fdiscord.gg%2FwpaavgRMAE 302
 /worlds https://docs.wazoo.dev/projects/worlds 302
 /worlds/ https://docs.wazoo.dev/projects/worlds 302
 /docs https://docs.wazoo.dev 302
@@ -26,6 +30,8 @@
 /linkedin/* https://www.linkedin.com/company/wazootech/:splat 302
 /x/* https://x.com/wazootech/:splat 302
 /meet/* https://calendar.app.google/nnGTzDSGj1SoXNMPA/:splat 302
+/live/* https://www.youtube.com/@WazooEthan/live/:splat 302
+/calendar/* https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wazoo+live+stream+%2B+Discord+voice+chat&dates=20270105T183000%2F20270105T200000&ctz=America%2FLos_Angeles&location=https%3A%2F%2Fwww.youtube.com%2F%40WazooEthan%2Flive&details=Stream+at+6%3A30+PM+PT%2C+then+voice+chat+at+7%3A30+PM+PT%3A+https%3A%2F%2Fdiscord.gg%2FwpaavgRMAE/:splat 302
 /worlds/* https://docs.wazoo.dev/projects/worlds/:splat 302
 /docs/* https://docs.wazoo.dev/:splat 302
 /console/* https://console.wazoo.dev/:splat 302
