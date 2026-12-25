@@ -9,9 +9,10 @@
     "generate": "bun scripts/generate.ts",
     "fmt": "bun fmt --no-script",
     "fmt:check": "bun fmt --no-script --check",
-    "lint": "oxlint --deny-warnings scripts",
+    "lint": "oxlint --deny-warnings scripts worker",
     "check": "bun check --no-script",
     "test": "bun test ./scripts",
+    "test:live": "bun test ./scripts/live.ts",
     "ci": "bun run fmt:check && bun run lint && bun run check && bun run test"
   },
   "dependencies": {

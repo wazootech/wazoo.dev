@@ -1,8 +1,8 @@
 import { parseHTML } from "linkedom";
-import { ok, strictEqual, throws } from "node:assert/strict";
+import { deepStrictEqual, ok, strictEqual, throws } from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { buildArtifacts } from "./artifacts.ts";
+import { buildArtifacts, redirects } from "./artifacts.ts";
 import { readPage, resolveHref } from "./markdown.ts";
 import { absolute, markdownPathFor, PAGES } from "./pages.ts";
 
@@ -60,6 +60,31 @@ test("scripts, hidden content, and unfilled links are dropped", () => {
 
 test("a page without a description fails loudly", () => {
   throws(() => readPage("<h1>Title</h1><main></main>", "/"), /description/);
+});
+
+test("short links become redirects, exact rules first", () => {
+  strictEqual(
+    redirects({ meet: "https://a.example/b", in: "https://c.example/d/" }),
+    [
+      "/meet https://a.example/b 302",
+      "/meet/ https://a.example/b 302",
+      "/in https://c.example/d/ 302",
+      "/in/ https://c.example/d/ 302",
+      "/meet/* https://a.example/b/:splat 302",
+      "/in/* https://c.example/d/:splat 302",
+      "",
+    ].join("\n"),
+  );
+});
+
+test("the documented Cloudflare rule lists every page", () => {
+  const rule = read("README.md").match(/uri\.path in \{([^}]*)\}/)?.[1];
+  const paths = Array.from(rule?.matchAll(/"([^"]+)"/g) ?? [], (m) => m[1]);
+  deepStrictEqual(
+    paths,
+    PAGES.map((page) => page.path),
+    "update the rule in README.md, then in Cloudflare",
+  );
 });
 
 test("agent guide explains when to use Wazoo", () => {

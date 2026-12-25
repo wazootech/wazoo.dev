@@ -16,6 +16,7 @@ animations
 !index.md
 !DESIGN.md
 scripts
+worker
 package.json
 bun.lock
 bunfig.toml

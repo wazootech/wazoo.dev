@@ -54,6 +54,20 @@ test("homepage shows the Cartesia Startups logo without JavaScript", () => {
   }
 });
 
+test("homepage credits The Little AI Company for evals without JavaScript", () => {
+  const { document } = parseHTML(readFileSync("index.html", "utf8"));
+  const link = document.querySelector(
+    '.partner-logos a[href="https://littleaicompany.com/"]',
+  );
+  ok(link);
+  match(link.textContent ?? "", /Evals sponsored by The Little AI Company/);
+  const image = link.querySelector("img");
+  ok(image);
+  ok(image.getAttribute("alt"));
+  const asset = image.getAttribute("src")!.replace(/^\//, "");
+  ok(existsSync(asset), asset);
+});
+
 test("the brand guide's design file is included in static assets", () => {
   match(readFileSync(".assetsignore", "utf8"), /^!DESIGN\.md$/m);
   match(readFileSync("DESIGN.md", "utf8"), /name: Wazoo/);

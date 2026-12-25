@@ -358,6 +358,26 @@ body {
   width: auto;
 }
 
+/* A logo with no wordmark of its own, so the name is set as text beside it. At
+   0.7rem it fits in one row with the Cartesia logo at desktop width. */
+.partner-credit {
+  display: flex;
+}
+
+.partner-credit a {
+  color: #b0b0b1;
+  font-size: 0.7rem;
+  gap: 0.6rem;
+  line-height: 1.3;
+  text-decoration: none;
+}
+
+/* The mark is 11 pixels tall: 22px keeps every pixel square. */
+.partner-credit img {
+  flex: none;
+  height: 22px;
+}
+
 /* Legal Links */
 .legal-links {
   margin-top: 1rem;
@@ -672,6 +692,9 @@ body {
   .social-link:hover,
   .legal-links a:hover {
     color: #9a4f00; /* orange text on eggshell; brand orange is about 2:1 */
+  }
+  .partner-credit a {
+    color: #4b4332; /* Umber */
   }
   .legal-links a {
     color: #5c5548; /* #7c7c7c is 3.7:1 on eggshell */
