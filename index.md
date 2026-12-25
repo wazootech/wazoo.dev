@@ -1,6 +1,6 @@
 # Wazoo
 
-> Wazoo builds memory for AI agents: facts stored in a knowledge graph that agents can search and query.
+> Wazoo builds verifiable memory for AI agents: facts in a knowledge graph, with their sources, that they can query exactly.
 
 Source: https://wazoo.dev/
 
@@ -20,7 +20,7 @@ Large Language Models are geniuses in empty rooms. They process text in a vacuum
 
 We are building living, breathing world models where AI agents navigate a deterministic, real-time map of reality. At **Wazoo**, we develop the primitives for a more connected, AI-native Semantic Web:
 
--   NEW [**Wazoo Platform**](https://docs.wazoo.dev/): World models as a service. A neuro-symbolic memory layer that exposes the synergy of vector search with the precision of keyword search and SPARQL.
+-   NEW [**Wazoo Platform**](https://docs.wazoo.dev/): Verifiable memory for AI agents. Search it by keyword or meaning, or query it exactly with SPARQL.
 
 — The Wazoo Team
 

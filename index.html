@@ -10,7 +10,7 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="Wazoo">
     <meta property="og:description"
-      content="Wazoo builds memory for AI agents: facts stored in a knowledge graph that agents can search and query.">
+      content="Wazoo builds verifiable memory for AI agents: facts in a knowledge graph, with their sources, that they can query exactly.">
     <meta property="og:url" content="https://wazoo.dev/">
     <meta property="og:image" content="https://wazoo.dev/assets/wazoo_preview.png">
     <meta property="og:image:width" content="1200">
@@ -19,7 +19,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <title>Wazoo</title>
     <meta name="description"
-      content="Wazoo builds memory for AI agents: facts stored in a knowledge graph that agents can search and query.">
+      content="Wazoo builds verifiable memory for AI agents: facts in a knowledge graph, with their sources, that they can query exactly.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -61,7 +61,7 @@
             "https://github.com/wazootech",
             "https://github.com/wazootech/worlds"
           ],
-          "description": "Wazoo Technologies is building the hippocampus for AI agents—a neuro-symbolic infrastructure layer that provides persistent, auditable memory by combining vector search with SPARQL knowledge graphs. Their Worlds Platform empowers individuals to command digital environments with the same fluidity they command their own thoughts.",
+          "description": "Wazoo builds verifiable memory for AI agents: facts in a knowledge graph, with their sources, that they can query exactly.",
           "foundationalPrinciple": [
             "Documentation-Driven Development (DDD)",
             "Itemized OS",
@@ -77,9 +77,9 @@
           "@type": "WebSite",
           "@id": "https://wazoo.dev/#website",
           "url": "https://wazoo.dev",
-          "name": "Wazoo - World Engine for AI Agents",
+          "name": "Wazoo",
           "alternateName": ["Wazoo Technologies", "wazoo.dev"],
-          "description": "Neuro-symbolic infrastructure layer for AI agents. Build persistent, auditable memory with vector search + SPARQL knowledge graphs.",
+          "description": "Wazoo builds verifiable memory for AI agents: facts in a knowledge graph, with their sources, that they can query exactly.",
           "publisher": {
             "@id": "https://wazoo.dev/#organization"
           },
@@ -93,7 +93,7 @@
           "@type": "SoftwareSourceCode",
           "@id": "https://github.com/wazootech/worlds/#repository",
           "name": "worlds",
-          "description": "Open-source neuro-symbolic infrastructure for AI agent memory",
+          "description": "Open-source verifiable memory for AI agents",
           "url": "https://github.com/wazootech/worlds",
           "programmingLanguage": ["TypeScript", "Deno"],
           "license": "https://spdx.org/licenses/MIT",
@@ -110,8 +110,8 @@
           "url": "https://docs.wazoo.dev",
           "about": {
             "@type": "Thing",
-            "name": "World Engine",
-            "description": "Neuro-symbolic AI agent memory infrastructure"
+            "name": "Worlds",
+            "description": "Verifiable memory for AI agents"
           },
           "publisher": {
             "@id": "https://wazoo.dev/#organization"
@@ -190,9 +190,9 @@
             <a
               href="https://docs.wazoo.dev/"
               class="link"
-            ><strong>Wazoo Platform</strong></a>: World models as a service. A
-            neuro-symbolic memory layer that exposes the synergy of vector
-            search with the precision of keyword search and SPARQL.
+            ><strong>Wazoo Platform</strong></a>: Verifiable
+            memory for AI agents. Search it by keyword or meaning, or query it
+            exactly with SPARQL.
           </li>
         </ul>
 
@@ -390,7 +390,7 @@
     <script>
     (function () {
       var prompt =
-        "I want to understand how Wazoo builds persistent, auditable memory for AI agents. Summarize what Wazoo does, their approach to neuro-symbolic knowledge graphs, and why it matters for AI agent memory. Use information from their website: https://wazoo.dev";
+        "I want to understand how Wazoo builds verifiable memory for AI agents. Summarize what Wazoo does, how it uses knowledge graphs, and why it matters for AI agent memory. Use information from their website: https://wazoo.dev";
       var encoded = encodeURIComponent(prompt);
       document.getElementById("ask-chatgpt").href = "https://chatgpt.com/?prompt=" +
         encoded;

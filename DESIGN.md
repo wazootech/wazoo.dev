@@ -61,8 +61,7 @@ identity.
 
 ## Overview
 
-Wazoo builds persistent, neuro-symbolic memory infrastructure (world models as a
-service) for AI agents. The design system reinforces a developer-first,
+Wazoo builds verifiable memory for AI agents. The design system reinforces a developer-first,
 high-fidelity, and slightly quirky technical identity. It utilizes a
 dark-mode-first, system-adaptive aesthetic with vibrant Sunset Orange accents
 and monospaced typography.
