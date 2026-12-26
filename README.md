@@ -33,7 +33,7 @@ The rule that does this is **not in this repository**. It is a URL rewrite rule
 in Cloudflare, under Rules for the `wazoo.dev` zone:
 
 ```text
-Match:        http.host eq "wazoo.dev" and http.request.uri.path in {"/" "/team/" "/brand/" "/stream-privacy/"} and any(lower(http.request.headers["accept"][*])[*] contains "text/markdown")
+Match:        http.host eq "wazoo.dev" and http.request.uri.path in {"/" "/team/" "/contact/" "/brand/" "/stream-privacy/"} and any(lower(http.request.headers["accept"][*])[*] contains "text/markdown")
 Rewrite path: concat(http.request.uri.path, "index.md")
 ```
 

@@ -12,6 +12,7 @@ Start with the [documentation index](https://docs.wazoo.dev/llms.txt). Wazoo is 
 
 - [Wazoo](https://wazoo.dev/index.md): Wazoo builds verifiable memory for AI agents: facts in a knowledge graph, with their sources, that they can query exactly.
 - [Team](https://wazoo.dev/team/index.md): Meet the team behind Wazoo Technologies.
+- [Contact](https://wazoo.dev/contact/index.md): How to reach Wazoo Technologies with a question, a bug, a meeting request or a security report.
 - [Brand Guidelines](https://wazoo.dev/brand/index.md): Official Wazoo visual identity, color, typography, motion, and design assets.
 - [Wazoo Stream privacy policy](https://wazoo.dev/stream-privacy/index.md): What the Wazoo Stream alerts tool reads from YouTube, where it keeps it, and how to remove it.
 
