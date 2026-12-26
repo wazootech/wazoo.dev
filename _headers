@@ -6,6 +6,10 @@
   Vary: Accept
 /team/index.md
   Vary: Accept
+/contact/
+  Vary: Accept
+/contact/index.md
+  Vary: Accept
 /brand/
   Vary: Accept
 /brand/index.md
