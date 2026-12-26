@@ -12,7 +12,7 @@ Alpha
 
 ## Join the Wazoo alpha.
 
-Anyone can sign up, no approval needed. Wazoo is not available in every country yet. The alpha is [free](https://docs.wazoo.dev/platform/pricing).
+Sign-up is open and needs no approval. EU, Norway, Iceland and Liechtenstein are not available yet. If you are in one of those places, you can still [self-host](https://docs.wazoo.dev/contribute/self-host). The alpha is [free](https://docs.wazoo.dev/platform/pricing).
 
 [Sign up](https://console.wazoo.dev/)
 
