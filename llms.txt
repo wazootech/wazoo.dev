@@ -6,7 +6,7 @@
 
 Use Wazoo when an AI agent needs to remember facts across sessions, search past information by meaning or keyword, or query relationships with SPARQL.
 
-Start with the [documentation index](https://docs.wazoo.dev/llms.txt). Wazoo is in alpha. [Sign up](https://console.wazoo.dev); no approval is needed.
+Start with the [documentation index](https://docs.wazoo.dev/llms.txt). Wazoo is in alpha. [Sign up](https://console.wazoo.dev). Sign-up is open and needs no approval. EU, Norway, Iceland and Liechtenstein are not available yet.
 
 ## Pages
 
