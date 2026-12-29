@@ -372,10 +372,9 @@ body {
   text-decoration: none;
 }
 
-/* The mark is 11 pixels tall: 22px keeps every pixel square. */
 .partner-credit img {
   flex: none;
-  height: 22px;
+  height: 24px;
 }
 
 /* Legal Links */

@@ -54,13 +54,13 @@ test("homepage shows the Cartesia Startups logo without JavaScript", () => {
   }
 });
 
-test("homepage credits The Little AI Company for evals without JavaScript", () => {
+test("homepage credits Jeff Kazzee for evals without JavaScript", () => {
   const { document } = parseHTML(readFileSync("index.html", "utf8"));
   const link = document.querySelector(
-    '.partner-logos a[href="https://littleaicompany.com/"]',
+    '.partner-logos a[href="https://jeffkazzee.dev/"]',
   );
   ok(link);
-  match(link.textContent ?? "", /Evals sponsored by The Little AI Company/);
+  match(link.textContent ?? "", /Evals sponsored by Jeff Kazzee/);
   const image = link.querySelector("img");
   ok(image);
   ok(image.getAttribute("alt"));
