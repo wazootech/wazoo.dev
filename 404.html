@@ -105,24 +105,6 @@
       }
     }
     </style>
-    <script type="importmap">
-    {
-      "imports": {
-        "@fartlabs/go": "https://esm.sh/jsr/@fartlabs/go@0.0.4"
-      }
-    }
-    </script>
-    <script type="module">
-    import { go } from "@fartlabs/go";
-    import shortlinks from "/shortlinks.json" with { type: "json" };
-
-    // go() returns a URL (the same one when nothing matches), so compare
-    // hrefs, not a URL object against a string. If the import or go() fails,
-    // the 404 content already on the page stays visible.
-    const current = new URL(location.href);
-    const destination = go(current, shortlinks);
-    if (destination.href !== current.href) location.replace(destination.href);
-    </script>
   </head>
   <body>
     <div class="card">

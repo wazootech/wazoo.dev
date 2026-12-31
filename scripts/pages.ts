@@ -4,6 +4,7 @@ export const SITE = "https://wazoo.dev";
 export const PAGES = [
   { path: "/", source: "index.html" },
   { path: "/team/", source: "team/index.html" },
+  { path: "/contact/", source: "contact/index.html" },
   { path: "/brand/", source: "brand/index.html" },
   { path: "/stream-privacy/", source: "stream-privacy/index.html" },
 ];

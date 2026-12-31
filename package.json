@@ -2,16 +2,17 @@
   "name": "wazoo.dev",
   "private": true,
   "type": "module",
-  "packageManager": "bun@1.4.5",
+  "packageManager": "bun@1.5.0",
   "scripts": {
     "dev": "bun scripts/serve.ts",
     "motion": "cd animations && npm install && npm run build",
     "generate": "bun scripts/generate.ts",
     "fmt": "bun fmt --no-script",
     "fmt:check": "bun fmt --no-script --check",
-    "lint": "oxlint --deny-warnings scripts",
+    "lint": "oxlint --deny-warnings scripts worker",
     "check": "bun check --no-script",
     "test": "bun test ./scripts",
+    "test:live": "bun test ./scripts/live.ts",
     "ci": "bun run fmt:check && bun run lint && bun run check && bun run test"
   },
   "dependencies": {
@@ -22,6 +23,6 @@
   "devDependencies": {
     "@types/node": "^26.0.0",
     "@types/turndown": "^5.0.5",
-    "oxlint": "1.97.0"
+    "oxlint": "1.98.0"
   }
 }

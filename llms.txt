@@ -1,17 +1,18 @@
 # Wazoo
 
-> Wazoo builds memory for AI agents: facts stored in a knowledge graph that agents can search and query.
+> Wazoo builds verifiable memory for AI agents: facts in a knowledge graph, with their sources, that they can query exactly.
 
 ## When to use Wazoo
 
 Use Wazoo when an AI agent needs to remember facts across sessions, search past information by meaning or keyword, or query relationships with SPARQL.
 
-Start with the [documentation index](https://docs.wazoo.dev/llms.txt). Wazoo is in alpha. [Request access](https://wazoo.dev/alpha).
+Start with the [documentation index](https://docs.wazoo.dev/llms.txt). Wazoo is in alpha. [Sign up](https://console.wazoo.dev). Sign-up is open and needs no approval. EU, Norway, Iceland and Liechtenstein are not available yet. If you are in one of those places, you can still [self-host](https://docs.wazoo.dev/contribute/self-host).
 
 ## Pages
 
-- [Wazoo](https://wazoo.dev/index.md): Wazoo builds memory for AI agents: facts stored in a knowledge graph that agents can search and query.
+- [Wazoo](https://wazoo.dev/index.md): Wazoo builds verifiable memory for AI agents: facts in a knowledge graph, with their sources, that they can query exactly.
 - [Team](https://wazoo.dev/team/index.md): Meet the team behind Wazoo Technologies.
+- [Contact](https://wazoo.dev/contact/index.md): How to reach Wazoo Technologies with a question, a bug, a meeting request or a security report.
 - [Brand Guidelines](https://wazoo.dev/brand/index.md): Official Wazoo visual identity, color, typography, motion, and design assets.
 - [Wazoo Stream privacy policy](https://wazoo.dev/stream-privacy/index.md): What the Wazoo Stream alerts tool reads from YouTube, where it keeps it, and how to remove it.
 
